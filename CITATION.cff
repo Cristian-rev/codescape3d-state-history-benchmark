@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "CodeScape3D state-history benchmark"
+authors:
+  - family-names: "Revueltas Correa"
+    given-names: "Cristian Camilo"
+    orcid: "https://orcid.org/0000-0001-6141-9815"
+    affiliation: "Universidad de Córdoba"
+version: "1.0.0"
+date-released: "2026-11-23"
+license: MIT

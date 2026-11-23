@@ -1,0 +1,7 @@
+Historiales verificados: 420; estados: 1818138
+razon_B < 1: 130 de 180; q(BH) < 0,05: 179
+razon_C < 1: 180 de 180; q(BH) < 0,05: 180
+razon_B_man < 1: 0 de 180; q(BH) < 0,05: 180
+razon_C_man < 1: 0 de 180; q(BH) < 0,05: 180
+log10(t_B) = -2.2568 + 0.9520 log10(eventos); r = 0.9983; n = 60
+t_B (us) = -1.3599 + 3.9572 ns/evento; r = 0.9963
