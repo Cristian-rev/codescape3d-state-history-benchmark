@@ -1,8 +1,9 @@
 {
-  "title": "CodeScape3D state-history benchmark: full snapshots, operation logs and hybrid checkpointing",
+  "title": "CodeScape3D state-history benchmark: snapshots, naive and delta-encoded operation logs, and checkpoints",
   "upload_type": "software",
-  "description": "Code and raw measurements for the article 'Bounded-latency state histories for algorithm visualizers: full snapshots, operation logs and hybrid checkpointing'.",
+  "description": "Code and raw measurements for the article 'Delta-encoded operation logs with checkpoints for step histories in algorithm visualizers: an empirical study'.",
   "creators": [{"name": "Revueltas Correa, Cristian Camilo", "affiliation": "Universidad de Córdoba", "orcid": "0000-0001-6141-9815"}],
   "license": "MIT",
-  "keywords": ["algorithm visualization", "state management", "operation log", "checkpointing", "JavaScript"]
+  "version": "2.0.0",
+  "keywords": ["algorithm visualization", "state management", "operation log", "delta encoding", "checkpointing", "JavaScript"]
 }
